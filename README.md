@@ -206,6 +206,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Youtube video course by Andrew Brown of ExamPro: 10.5 hours video](https://www.youtube.com/watch?v=Ia-UEYYR44s)
 * _paid_ [A Cloud Guru course by Ryan Kroonenburg: 22.7 hours video and 1 practice exam](https://acloud.guru/learn/aws-certified-solutions-architect-associate)
 * _paid_ [Video course by Adrian Cantrill: 50+ hours video and 2 practice exams](https://learn.cantrill.io/p/aws-certified-solutions-architect-associate-saa-c02)
+* _paid_ [Codemia SAA-C03 course: 22 lessons and 3 practice exams](https://codemia.io/courses/aws_solutions_architect_associate)
 
 ### Practice Exams
 
