@@ -24,6 +24,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 - [AWS Certified Machine Learning Engineer - Associate](#aws-certified-machine-learning-engineer---associate-mla-c02)
 - [AWS Certified Solutions Architect - Professional](#aws-certified-solutions-architect---professional-sap-c01)
 - [AWS Certified DevOps Engineer - Professional](#aws-certified-devops-engineer---professional-dop-c01)
+- [AWS Certified Generative AI Developer - Professional](#aws-certified-generative-ai-developer---professional-aip-c01)
 - [AWS Certified Data Analytics - Specialty](#aws-certified-data-analytics---specialty-das-c01)
 - [AWS Certified Database - Specialty](#aws-certified-database---specialty-dbs-c01)
 
@@ -353,6 +354,20 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 
 * [What it takes to pass the AWS Certified DevOps Engineer — Professional exam](https://medium.com/@apzuk3/what-it-takes-to-pass-the-aws-certified-devops-engineer-professional-exam-40453cf0e3d4)
 * [4 Tips for Becoming an AWS Certified DevOps Engineer](https://victorops.com/blog/4-tips-for-becoming-an-aws-certified-devops-engineer)
+
+## AWS Certified Generative AI Developer - Professional (AIP-C01)
+
+*Validate the ability to build, secure and run generative AI applications on AWS*
+
+### Official Pages
+
+* [Certification Page](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/)
+* [Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html)
+* [Exam Prep Plan on AWS Skill Builder](https://skillbuilder.aws/learning-plan/9VXVGYT38G/exam-prep-plan-aws-certified-generative-ai-developer--professional-aipc01--english/4SCMN2659K)
+
+### Practice Exams
+
+* [LevelUpWith](https://www.levelupwith.com/course/course-dc00a8b71b33/practice-questions) — Ten free AIP-C01 practice questions, each with its answer and an explanation, no account needed; the full course and its timed mock exam are paid.
 
 ## AWS Certified Data Analytics - Specialty (DAS-C01)
 
