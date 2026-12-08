@@ -149,6 +149,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * _paid_ [CrushCert](https://crushcert.com/aws-cloud-practitioner-practice-test) — Adaptive practice questions, hands-on AWS labs and timed mock exams; 7-day free trial.
 * [ExamIT Lab](https://examitlab.com/exams/clf-c02) — Free CLF-C02 practice questions with detailed explanations, plus a simulated AWS Management Console for hands-on labs.
 * _paid_ [DBCloud Academy](https://dbcloud.academy/) — Bilingual (English & Spanish) AWS exam simulator with timed, domain-mapped questions and score review. Free practice demo, no signup; 30-day money-back guarantee.
+* [Bitzu](https://bitzuapp.com/certs/aws-clf/) — Free CLF-C02 study notes for 72 topics with sample questions and explanations on the web, no signup; the full question bank is in a freemium iOS and Android app.
 
 ### Notes
 
@@ -176,6 +177,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [CertifyDeck](https://www.certifydeck.com/en/certifications/aif-c01/sample-questions) — Free AIF-C01 sample questions with explanations, in English and Spanish; the full practice bank and timed mock exams are freemium.
 * [Certopolis](https://certopolis.com/?src=awesome-aws) — Free AIF-C01 practice as a city-builder game: 415 questions, each written from the AWS docs page it cites; right answers raise buildings, wrong ones bring the question back. No signup.
 * _paid_ [CrushCert](https://crushcert.com/aws-ai-practitioner-practice-test) — Adaptive practice questions, hands-on AWS labs and timed mock exams; 7-day free trial.
+* [Bitzu](https://bitzuapp.com/certs/aws-aif/) — Free AIF-C01 study notes for 50 topics with sample questions and explanations on the web, no signup; the full question bank is in a freemium iOS and Android app.
 
 ## AWS Certified AI Business Strategist (AIB-C01)
 
@@ -224,6 +226,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Certopolis](https://certopolis.com/?src=awesome-aws) — Free SAA-C03 practice as a city-builder game: 3,100+ questions, each written from the AWS docs page it cites; right answers raise buildings, wrong ones bring the question back. No signup.
 * _paid_ [CrushCert](https://crushcert.com/aws-solutions-architect-practice-test) — Adaptive practice questions, hands-on AWS labs and timed mock exams; 7-day free trial.
 * [ExamIT Lab](https://examitlab.com/exams/saa-c03) — Free SAA-C03 practice questions with detailed explanations, plus hands-on labs in a simulated AWS Management Console.
+* [Bitzu](https://bitzuapp.com/certs/aws-saa/) — Free SAA-C03 study notes for 80 topics with sample questions and explanations on the web, no signup; the full question bank is in a freemium iOS and Android app.
 
 ### Notes
 
