@@ -307,6 +307,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 ### Practice Exams
 
 * [CertifyDeck](https://www.certifydeck.com/en/certifications/mla-c02/sample-questions) — Free MLA-C02 sample questions with explanations, in English and Spanish; the full practice bank and timed mock exams are freemium.
+* [NextGenCertPrep MLA-C02 diagnostic](https://nextgencertprep.com/mla-c02/diagnostic/) - Ten free questions with explanations for each option and a breakdown by domain. No account required.
 
 ## AWS Certified Solutions Architect - Professional (SAP-C01)
 
