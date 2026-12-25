@@ -240,6 +240,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Certopolis](https://certopolis.com/?src=awesome-aws) — Free SAA-C03 practice as a city-builder game: 3,100+ questions, each written from the AWS docs page it cites; right answers raise buildings, wrong ones bring the question back. No signup.
 * _paid_ [CrushCert](https://crushcert.com/aws-solutions-architect-practice-test) — Adaptive practice questions, hands-on AWS labs and timed mock exams; 7-day free trial.
 * [ExamIT Lab](https://examitlab.com/exams/saa-c03) — Free SAA-C03 practice questions with detailed explanations, plus hands-on labs in a simulated AWS Management Console.
+* [Well-Architected](https://wellarchitected.notloudlabs.com): Free SAA-C03 scenarios you build on an interactive canvas, then get scored check-by-check against a reference architecture. No signup.
 * [Bitzu](https://bitzuapp.com/certs/aws-saa/) — Free SAA-C03 study notes for 80 topics with sample questions and explanations on the web, no signup; the full question bank is in a freemium iOS and Android app.
 * [Nex Arc Learning free SAA-C03 questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/aws/saa-c03) — 10 original practice questions on GitHub with the answer and an explanation for every option, no signup, CC BY-NC 4.0; the full practice exam on the maker's site is paid.
 * [Cert Espresso](https://certespresso.com/saa-c03/) — Free SAA-C03 practice: 170 original questions with explanations, a 50-question mock exam and a full video course. No signup.
