@@ -26,6 +26,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 - [AWS Certified DevOps Engineer - Professional](#aws-certified-devops-engineer---professional-dop-c01)
 - [AWS Certified Data Analytics - Specialty](#aws-certified-data-analytics---specialty-das-c01)
 - [AWS Certified Database - Specialty](#aws-certified-database---specialty-dbs-c01)
+- [AWS Certified Security - Specialty](#aws-certified-security---specialty-scs-c03)
 
  ## Official AWS Certification Pages
 
@@ -436,6 +437,19 @@ _This certification was formerly known as AWS Certified Big Data - Specialty._
 ### Notes
 
 * [How to prepare and pass the AWS Database Specialty Exam (and chill)?](https://medium.com/@ajinkyakiransoitkar/how-to-prepare-and-pass-the-aws-database-specialty-exam-and-chill-2b100a50319f)
+
+## AWS Certified Security - Specialty (SCS-C03)
+
+*Validate your ability to secure data, workloads, and infrastructure on AWS*
+
+### Official Pages
+
+* [Certification Page](https://aws.amazon.com/certification/certified-security-specialty/)
+* [Exam Guide](https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html)
+
+### Practice Exams
+
+* [CyberJobs.cc: 48 free questions, each answer sourced to the AWS documentation (no login)](https://cyberjobs.cc/cybersecurity-practice-tests/aws-security-specialty)
 
 ## Contribute
 
