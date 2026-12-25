@@ -178,6 +178,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 ### Study Guides
 
 * [AWS Certified AI Practitioner (AIF-C01) Guide](https://aiarch.dev/aws-ai-practitioner-certification) — The five exam domains, who the exam is for, format and cost, and a preparation sequence. Domains, weights and pass mark confirmed against the official exam guide. Ends with five sample questions.
+* [AIF-C01 Study Guide](https://ravikirans.com/aif-c01-ai-practitioner/) — All five exam domains and their tasks, each mapped to the official AWS documentation pages to read. Free, no signup.
 
 ### Practice Exams
 
