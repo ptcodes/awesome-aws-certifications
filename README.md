@@ -150,6 +150,9 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [ExamIT Lab](https://examitlab.com/exams/clf-c02) — Free CLF-C02 practice questions with detailed explanations, plus a simulated AWS Management Console for hands-on labs.
 * _paid_ [DBCloud Academy](https://dbcloud.academy/) — Bilingual (English & Spanish) AWS exam simulator with timed, domain-mapped questions and score review. Free practice demo, no signup; 30-day money-back guarantee.
 * [quizmill](https://aws-clf.quizmill.dev/?ref=awesome-aws) — 30 free CLF-C02 practice questions in an installable app that works offline, each with an explanation and a link to the AWS docs page it was written from, plus a timed readiness check. No signup; the full 79-question bank is paid.
+* [BytePatterns](https://bytepatterns.com/aws-certifications/cloud-practitioner) — Free full-length timed CLF-C02 practice exam (65 questions) with every answer option explained; further exams are paid one-time packs.
+* [ExamPark](https://exampark.app/exams/aws-cloud-practitioner/) — Free full-length CLF-C02 practice exam with an explanation for every option. No sign-up. Extra practice sets are a one-time payment.
+* _paid_ [The Work Gym: two timed CLF-C02 practice exams in a simulated console, mapped to AWS lessons](https://theworkgym.com/certifications/aws-cloud-practitioner/)
 
 ### Notes
 
