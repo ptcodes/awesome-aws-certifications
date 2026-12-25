@@ -341,6 +341,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 ### Practice Exams
 
 * [CertifyDeck](https://www.certifydeck.com/en/certifications/mla-c02/sample-questions) — Free MLA-C02 sample questions with explanations, in English and Spanish; the full practice bank and timed mock exams are freemium.
+* [NextGenCertPrep MLA-C02 diagnostic](https://nextgencertprep.com/mla-c02/diagnostic/) - Ten free questions with explanations for each option and a breakdown by domain. No account required.
 * [Nex Arc Learning free MLA-C02 questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/aws/mla-c02) — 10 original practice questions on GitHub with the answer and an explanation for every option, no signup, CC BY-NC 4.0; the full practice exam on the maker's site is paid.
 * [Cert Espresso](https://certespresso.com/mla-c02/) — Free MLA-C02 practice: 175 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-mla-c02/) — 15 free, original MLA-C02 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-mla-c02/) with domain weights and a study plan. No signup.
