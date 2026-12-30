@@ -192,6 +192,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Nex Arc Learning free AIF-C01 questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/aws/aif-c01) — 10 original practice questions on GitHub with the answer and an explanation for every option, no signup, CC BY-NC 4.0; the full practice exam on the maker's site is paid.
 * [Cert Espresso](https://certespresso.com/aif-c01/) — Free AIF-C01 practice: 152 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-aif-c01/) — 12 free, original AIF-C01 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-aif-c01/) with domain weights and a study plan. No signup.
+* [LearnMLByDoing AIF-C01](https://learnmlbydoing.dev/certifications/aws-aif-c01) — 7 free AIF-C01 diagnostic questions covering all five domains, with explanations. No signup; the full 30-question bank is paid.
 
 ## AWS Certified AI Business Strategist (AIB-C01)
 
@@ -348,6 +349,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Cert Espresso](https://certespresso.com/mla-c02/) — Free MLA-C02 practice: 175 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-mla-c02/) — 15 free, original MLA-C02 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-mla-c02/) with domain weights and a study plan. No signup.
 * [quizmill](https://aws-mla.quizmill.dev/?ref=awesome-aws) — 30 free MLA-C02 practice questions in an installable app that works offline, each with an explanation and a link to the AWS docs page it was written from. No signup; the full 75-question bank is paid.
+* [LearnMLByDoing MLA-C02](https://learnmlbydoing.dev/certifications/aws-mla-c02) — 7 free MLA-C02 diagnostic questions covering all four domains, with explanations. No signup; the full 30-question bank is paid.
 
 ## AWS Certified Solutions Architect - Professional (SAP-C01)
 
