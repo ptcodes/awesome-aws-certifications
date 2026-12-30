@@ -158,6 +158,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [quizmill](https://aws-clf.quizmill.dev/?ref=awesome-aws) — 30 free CLF-C02 practice questions in an installable app that works offline, each with an explanation and a link to the AWS docs page it was written from, plus a timed readiness check. No signup; the full 79-question bank is paid.
 * [BytePatterns](https://bytepatterns.com/aws-certifications/cloud-practitioner) — Free full-length timed CLF-C02 practice exam (65 questions) with every answer option explained; further exams are paid one-time packs.
 * [ExamPark](https://exampark.app/exams/aws-cloud-practitioner/) — Free full-length CLF-C02 practice exam with an explanation for every option. No sign-up. Extra practice sets are a one-time payment.
+* [PassIT](https://passitstudy.com/en/demo/aws_ccp/?utm_source=awesome_aws_certifications&utm_medium=github&utm_campaign=authority) — Free CLF-C02 practice exam with explained questions and domain feedback, no sign-up; full question bank is a one-time €2.99 purchase.
 * _paid_ [The Work Gym: two timed CLF-C02 practice exams in a simulated console, mapped to AWS lessons](https://theworkgym.com/certifications/aws-cloud-practitioner/)
 
 ### Notes
@@ -192,6 +193,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Nex Arc Learning free AIF-C01 questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/aws/aif-c01) — 10 original practice questions on GitHub with the answer and an explanation for every option, no signup, CC BY-NC 4.0; the full practice exam on the maker's site is paid.
 * [Cert Espresso](https://certespresso.com/aif-c01/) — Free AIF-C01 practice: 152 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-aif-c01/) — 12 free, original AIF-C01 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-aif-c01/) with domain weights and a study plan. No signup.
+* [PassIT](https://passitstudy.com/en/demo/aws_aif_c01/?utm_source=awesome_aws_certifications&utm_medium=github&utm_campaign=authority) — Free AIF-C01 practice exam with explained questions and domain feedback, no sign-up; full question bank is a one-time €2.99 purchase.
 
 ## AWS Certified AI Business Strategist (AIB-C01)
 
