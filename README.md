@@ -159,6 +159,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [BytePatterns](https://bytepatterns.com/aws-certifications/cloud-practitioner) — Free full-length timed CLF-C02 practice exam (65 questions) with every answer option explained; further exams are paid one-time packs.
 * [ExamPark](https://exampark.app/exams/aws-cloud-practitioner/) — Free full-length CLF-C02 practice exam with an explanation for every option. No sign-up. Extra practice sets are a one-time payment.
 * _paid_ [The Work Gym: two timed CLF-C02 practice exams in a simulated console, mapped to AWS lessons](https://theworkgym.com/certifications/aws-cloud-practitioner/)
+* [FlashDeck.net](https://flashdeck.net/library/aws-cloud-practitioner-all-cards) — 253 CLF-C02 flashcards written from the official exam guide, readable without an account.
 
 ### Notes
 
