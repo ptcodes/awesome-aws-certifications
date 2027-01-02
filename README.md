@@ -22,6 +22,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 - [AWS Certified Developer - Associate](#aws-certified-developer---associate-dva-c01)
 - [AWS Certified SysOps Administrator - Associate](#aws-certified-sysops-administrator---associate-soa-c02)
 - [AWS Certified Machine Learning Engineer - Associate](#aws-certified-machine-learning-engineer---associate-mla-c02)
+- [AWS Certified Data Engineer - Associate](#aws-certified-data-engineer---associate-dea-c01)
 - [AWS Certified Solutions Architect - Professional](#aws-certified-solutions-architect---professional-sap-c01)
 - [AWS Certified DevOps Engineer - Professional](#aws-certified-devops-engineer---professional-dop-c01)
 - [AWS Certified Data Analytics - Specialty](#aws-certified-data-analytics---specialty-das-c01)
@@ -159,6 +160,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [BytePatterns](https://bytepatterns.com/aws-certifications/cloud-practitioner) — Free full-length timed CLF-C02 practice exam (65 questions) with every answer option explained; further exams are paid one-time packs.
 * [ExamPark](https://exampark.app/exams/aws-cloud-practitioner/) — Free full-length CLF-C02 practice exam with an explanation for every option. No sign-up. Extra practice sets are a one-time payment.
 * _paid_ [The Work Gym: two timed CLF-C02 practice exams in a simulated console, mapped to AWS lessons](https://theworkgym.com/certifications/aws-cloud-practitioner/)
+* [CloudExamPro](https://cloudexampro.com/aws-certified-cloud-practitioner-clf-c02/) — Free 30-minute CLF-C02 practice exam: 25 original questions with explanations and a score by domain. No signup; the full six-exam bank is paid.
 
 ### Notes
 
@@ -192,6 +194,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Nex Arc Learning free AIF-C01 questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/aws/aif-c01) — 10 original practice questions on GitHub with the answer and an explanation for every option, no signup, CC BY-NC 4.0; the full practice exam on the maker's site is paid.
 * [Cert Espresso](https://certespresso.com/aif-c01/) — Free AIF-C01 practice: 152 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-aif-c01/) — 12 free, original AIF-C01 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-aif-c01/) with domain weights and a study plan. No signup.
+* [CloudExamPro](https://cloudexampro.com/aws-certified-ai-practitioner-aif-c01-free-exam/) — Free 30-minute AIF-C01 practice exam: 25 original questions with explanations and a score by domain. No signup; the full six-exam bank is paid.
 
 ## AWS Certified AI Business Strategist (AIB-C01)
 
@@ -253,6 +256,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Cert Espresso](https://certespresso.com/saa-c03/) — Free SAA-C03 practice: 170 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-saa-c03/) — 12 free, original SAA-C03 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-saa-c03/) with domain weights and a study plan. No signup.
 * [quizmill](https://aws-saa.quizmill.dev/?ref=awesome-aws) — Free SAA-C03 practice app that works offline: 260 original questions, each with an explanation and a link to the AWS docs page it was written from, plus a timed readiness check that ranks your weak domains. No signup, and the questions are [open on GitHub](https://github.com/quizmill/packs-aws/tree/main/aws-saa).
+* [CloudExamPro](https://cloudexampro.com/aws-solutions-architect-associate-saa-c03/) — Free 50-minute SAA-C03 practice exam: 25 original questions with explanations and a score by domain. No signup; the full six-exam bank is paid.
 
 ### Notes
 
@@ -296,6 +300,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Cert Espresso](https://certespresso.com/dva-c03/) — Free DVA-C03 practice: 188 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-dva-c03/) — 12 free, original DVA-C03 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-dva-c03/) with domain weights and a study plan. No signup.
 * [quizmill](https://aws-dva.quizmill.dev/?ref=awesome-aws) — 30 free practice questions written from the DVA-C03 exam guide (the version that replaces DVA-C02 on 1 December 2026), in an installable app that works offline, each with an explanation and a link to the AWS docs page it was written from. No signup; the full 113-question bank is paid.
+* [CloudExamPro](https://cloudexampro.com/aws-certified-developer-associate-dva-c03-free-exam/) — Free 50-minute DVA-C03 practice exam: 25 original questions with explanations and a score by domain. No signup; the full six-exam bank is paid.
 
 ### Notes
 
@@ -324,6 +329,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Nex Arc Learning free SOA-C03 questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/aws/soa-c03) — 10 original practice questions on GitHub with the answer and an explanation for every option, no signup, CC BY-NC 4.0; the full practice exam on the maker's site is paid.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-soa-c03/) — 12 free, original SOA-C03 (CloudOps Engineer) practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-soa-c03/) with domain weights and a study plan. No signup.
 * [quizmill](https://aws-soa.quizmill.dev/?ref=awesome-aws) — 30 free practice questions for SOA-C03 (the exam now named CloudOps Engineer - Associate), in an installable app that works offline, each with an explanation and a link to the AWS docs page it was written from. No signup; the full 50-question bank is paid.
+* [CloudExamPro](https://cloudexampro.com/aws-certified-cloudops-engineer-associate-soa-c03-free-exam/) — Free 50-minute SOA-C03 practice exam: 25 original questions with explanations. No signup; the full six-exam bank is paid.
 
 ### Notes
 
@@ -348,6 +354,18 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Cert Espresso](https://certespresso.com/mla-c02/) — Free MLA-C02 practice: 175 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-mla-c02/) — 15 free, original MLA-C02 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-mla-c02/) with domain weights and a study plan. No signup.
 * [quizmill](https://aws-mla.quizmill.dev/?ref=awesome-aws) — 30 free MLA-C02 practice questions in an installable app that works offline, each with an explanation and a link to the AWS docs page it was written from. No signup; the full 75-question bank is paid.
+
+## AWS Certified Data Engineer - Associate (DEA-C01)
+
+*Build, operate and secure data pipelines on AWS*
+
+### Official Pages
+
+* [Certification Page](https://aws.amazon.com/certification/certified-data-engineer-associate/)
+
+### Practice Exams
+
+* [CloudExamPro](https://cloudexampro.com/aws-certified-data-engineer-associate-dea-c01-free-exam/) — Free 50-minute DEA-C01 practice exam: 25 original questions with explanations and a score by domain. No signup; the full six-exam bank is paid.
 
 ## AWS Certified Solutions Architect - Professional (SAP-C01)
 
