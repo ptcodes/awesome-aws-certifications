@@ -253,6 +253,7 @@ We encourage you to contribute to Awesome AWS Certifications! Please check out t
 * [Cert Espresso](https://certespresso.com/saa-c03/) — Free SAA-C03 practice: 170 original questions with explanations, a 50-question mock exam and a full video course. No signup.
 * [CertRamp](https://certramplearning.com/practice-questions/aws-saa-c03/) — 12 free, original SAA-C03 practice questions with an explanation for every answer option, plus an [exam guide](https://certramplearning.com/guides/aws-saa-c03/) with domain weights and a study plan. No signup.
 * [quizmill](https://aws-saa.quizmill.dev/?ref=awesome-aws) — Free SAA-C03 practice app that works offline: 260 original questions, each with an explanation and a link to the AWS docs page it was written from, plus a timed readiness check that ranks your weak domains. No signup, and the questions are [open on GitHub](https://github.com/quizmill/packs-aws/tree/main/aws-saa).
+* [ExamPrepPath](https://exampreppath.com/exams/saa-c03/practice) — 110 free SAA-C03 practice questions with domain and topic filters and explanations for each option. No account required.
 
 ### Notes
 
